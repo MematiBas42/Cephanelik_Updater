@@ -112,10 +112,10 @@
       "version_id": "44392408255:14467953459:2026-11-18T20:39:48Z"
     },
     "lsposed": {
-      "date": "15.11.2026 12:45",
-      "file_name": "Vector-v2.2-3119-Release.zip",
-      "source_url": "https://github.com/JingMatrix/Vector/actions/runs/43700186579",
-      "version_id": "43700186579:14156780358:2026-11-15T09:45:05Z"
+      "date": "01.12.2026 00:15",
+      "file_name": "Vector-v2.2-3120-Release.zip",
+      "source_url": "https://github.com/JingMatrix/Vector/actions/runs/46513092358",
+      "version_id": "46513092358:15422419987:2026-11-30T21:15:00Z"
     },
     "magiskalpha": {
       "date": "26.10.2026 16:26",
@@ -203,10 +203,10 @@
       "version_id": "TrickyAddonModule-v4.1-595-canary.zip"
     },
     "taddon_ci": {
-      "date": "14.11.2026 19:11",
-      "file_name": "TrickyAddonModule-v5.0-beta.4-741-canary.zip",
-      "source_url": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/actions/runs/43614212534",
-      "version_id": "43614212534:14121665503:2026-11-14T16:11:38Z"
+      "date": "01.12.2026 07:29",
+      "file_name": "TrickyAddonModule-v5.0-beta.4-742-canary.zip",
+      "source_url": "https://github.com/KOWX712/Tricky-Addon-Update-Target-List/actions/runs/46576063861",
+      "version_id": "46576063861:15453140183:2026-12-01T04:29:36Z"
     },
     "taddon_release": {
       "date": "21.10.2025 14:30",
@@ -383,11 +383,11 @@
       "version_id": "44392408255:14467953459:2026-11-18T20:39:48Z"
     },
     "lsposed": {
-      "file_name": "Vector-v2.2-3119-Release.zip",
+      "file_name": "Vector-v2.2-3120-Release.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 817,
-      "version_id": "43700186579:14156780358:2026-11-15T09:45:05Z"
+      "version_id": "46513092358:15422419987:2026-11-30T21:15:00Z"
     },
     "magiskalpha": {
       "file_name": "app-release.apk",
@@ -476,11 +476,11 @@
       "version_id": "TrickyAddonModule-v4.1-595-canary.zip"
     },
     "taddon_ci": {
-      "file_name": "TrickyAddonModule-v5.0-beta.4-741-canary.zip",
+      "file_name": "TrickyAddonModule-v5.0-beta.4-742-canary.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 920,
-      "version_id": "43614212534:14121665503:2026-11-14T16:11:38Z"
+      "version_id": "46576063861:15453140183:2026-12-01T04:29:36Z"
     },
     "taddon_release": {
       "file_name": "TrickyAddonModule-v4.2.zip",
