@@ -39,10 +39,10 @@
       "version_id": "2026-10-15T06:39:24Z"
     },
     "NyaZygisk": {
-      "date": "02.12.2026 02:25",
-      "file_name": "NyaZygisk-v2.6-416-166423e-release.zip",
-      "source_url": "https://t.me/NyaZygisk/136",
-      "version_id": "136"
+      "date": "02.12.2026 12:10",
+      "file_name": "NyaZygisk-v2.6-423-32d89ac-release.zip",
+      "source_url": "https://t.me/NyaZygisk/142",
+      "version_id": "142"
     },
     "ReLSPosed": {
       "date": "09.02.2026 07:53",
@@ -161,10 +161,10 @@
       "version_id": "2026-04-11T21:08:57Z"
     },
     "rezygisk": {
-      "date": "21.11.2026 18:32",
-      "file_name": "ReZygisk-v1.0.0-555-bfa54ef-release.zip",
-      "source_url": "https://github.com/PerformanC/ReZygisk/actions/runs/44919681602",
-      "version_id": "44919681602:14712478274:2026-11-21T15:32:26Z"
+      "date": "02.12.2026 17:53",
+      "file_name": "ReZygisk-v1.0.0-556-15564ff-release.zip",
+      "source_url": "https://github.com/PerformanC/ReZygisk/actions/runs/46907762772",
+      "version_id": "46907762772:15618133640:2026-12-02T14:53:09Z"
     },
     "shamiko": {
       "date": "18.06.2025 11:37",
@@ -304,11 +304,11 @@
       "version_id": "2026-10-15T06:39:24Z"
     },
     "NyaZygisk": {
-      "file_name": "NyaZygisk-v2.6-416-166423e-release.zip",
+      "file_name": "NyaZygisk-v2.6-423-32d89ac-release.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 930,
-      "version_id": "136"
+      "version_id": "142"
     },
     "ReLSPosed": {
       "file_name": "ReLSPosed-v1.0.2-7215-zygisk-release.zip",
@@ -431,11 +431,11 @@
       "version_id": "2026-04-11T21:08:57Z"
     },
     "rezygisk": {
-      "file_name": "ReZygisk-v1.0.0-555-bfa54ef-release.zip",
+      "file_name": "ReZygisk-v1.0.0-556-15564ff-release.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 916,
-      "version_id": "44919681602:14712478274:2026-11-21T15:32:26Z"
+      "version_id": "46907762772:15618133640:2026-12-02T14:53:09Z"
     },
     "shamiko": {
       "file_name": "Shamiko-v1.2.5-414-release.zip",
