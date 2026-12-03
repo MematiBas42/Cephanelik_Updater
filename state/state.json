@@ -39,10 +39,10 @@
       "version_id": "2026-10-15T06:39:24Z"
     },
     "NyaZygisk": {
-      "date": "02.12.2026 12:10",
-      "file_name": "NyaZygisk-v2.6-423-32d89ac-release.zip",
-      "source_url": "https://t.me/NyaZygisk/142",
-      "version_id": "142"
+      "date": "03.12.2026 21:00",
+      "file_name": "NyaZygisk-v2.6-427-5ae11b5-release.zip",
+      "source_url": "https://t.me/NyaZygisk/145",
+      "version_id": "145"
     },
     "ReLSPosed": {
       "date": "09.02.2026 07:53",
@@ -75,17 +75,17 @@
       "version_id": "2026-11-07T16:35:49Z"
     },
     "acc_module": {
-      "date": "26.09.2026 00:24",
-      "file_name": "acc_v2025.5.18-6.5.1-rc25_202505373.zip",
-      "source_url": "https://github.com/seyedehsanhadi/acc/releases/tag/v2025.5.18-6.5.1-rc25",
-      "version_id": "2026-09-25T21:24:54Z"
+      "date": "03.12.2026 20:27",
+      "file_name": "acc_v2025.5.18-6.5.1-rc26_202505458.zip",
+      "source_url": "https://github.com/seyedehsanhadi/acc/releases/tag/v2025.5.18-6.5.1-rc26",
+      "version_id": "2026-12-03T17:27:09Z"
     },
     "acca_app": {
-      "date": "26.09.2026 00:31",
-      "file_name": "AccA-2.0.1-rc24.apk",
+      "date": "03.12.2026 20:33",
+      "file_name": "AccA-2.0.1-rc25.apk",
       "link_only": true,
-      "source_url": "https://github.com/seyedehsanhadi/AccA/releases/tag/v2.0.1-rc24",
-      "version_id": "2026-09-25T21:31:45Z"
+      "source_url": "https://github.com/seyedehsanhadi/AccA/releases/tag/v2.0.1-rc25",
+      "version_id": "2026-12-03T17:33:09Z"
     },
     "bcr": {
       "date": "19.11.2026 04:41",
@@ -304,11 +304,11 @@
       "version_id": "2026-10-15T06:39:24Z"
     },
     "NyaZygisk": {
-      "file_name": "NyaZygisk-v2.6-423-32d89ac-release.zip",
+      "file_name": "NyaZygisk-v2.6-427-5ae11b5-release.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 930,
-      "version_id": "142"
+      "version_id": "145"
     },
     "ReLSPosed": {
       "file_name": "ReLSPosed-v1.0.2-7215-zygisk-release.zip",
@@ -340,18 +340,18 @@
       "version_id": "2026-11-07T16:35:49Z"
     },
     "acc_module": {
-      "file_name": "acc_v2025.5.18-6.5.1-rc25_202505373.zip",
+      "file_name": "acc_v2025.5.18-6.5.1-rc26_202505458.zip",
       "link_only": null,
       "link_preview_disabled": null,
       "message_id": 923,
-      "version_id": "2026-09-25T21:24:54Z"
+      "version_id": "2026-12-03T17:27:09Z"
     },
     "acca_app": {
-      "file_name": "AccA-2.0.1-rc24.apk",
+      "file_name": "AccA-2.0.1-rc25.apk",
       "link_only": true,
       "link_preview_disabled": true,
       "message_id": 924,
-      "version_id": "2026-09-25T21:31:45Z"
+      "version_id": "2026-12-03T17:33:09Z"
     },
     "bcr": {
       "file_name": "BCR-3.12-release.zip",
